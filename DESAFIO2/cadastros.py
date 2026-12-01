@@ -82,7 +82,8 @@ def cadastro_usuario():
                   'Codigo': id_usuario,
                   'Nome': nome_usuario,
                   'Tipo de usuário': tipo_usuario,
-                  'Curso ou setor': curso_setor
+                  'Curso ou setor': curso_setor,
+                  'Emprestimos': 0
             }
         
         usuarios.append(dados_usuarios)

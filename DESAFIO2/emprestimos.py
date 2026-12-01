@@ -56,9 +56,14 @@ def emprestimo_livro():
                 emprestimos.append(dados_emprestimo)
 
                 livro['Disponiveis'] -= 1
+                usuario['Emprestimos'] += 1
                 
                 salvar_dados('livros.json', livros)
                 salvar_dados('emprestimos.json',emprestimos)
+                salvar_dados('usuarios.json', usuarios)
+
+                print('→ EMPRÉSTIMO REALIZADO COM SUCESSO. ') 
+                input('Pressione ENTER para continuar...')
             else:
                 print('LIVRO INDISPONÍVEL! ')
                 input('Pressione ENTER para continuar...')

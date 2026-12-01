@@ -3,12 +3,14 @@
         "Codigo": 1,
         "Nome": "Gabriel Santos Ribeiro",
         "Tipo de usuário": "Estudante",
-        "Curso ou setor": "Ciência Da Computação"
+        "Curso ou setor": "Ciência Da Computação",
+        "Emprestimos": 0
     },
     {
         "Codigo": 2,
         "Nome": "Giovanna Proença Paz Freire",
-        "Tipo de usuário": "Professor",
-        "Curso ou setor": "Prof. Inglês"
+        "Tipo de usuário": "Estudante",
+        "Curso ou setor": "Odontologia",
+        "Emprestimos": 2
     }
 ]

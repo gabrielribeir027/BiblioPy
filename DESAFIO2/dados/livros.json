@@ -3,16 +3,8 @@
         "Codigo": 1,
         "Título": "Python Básico",
         "Autor": "André Olimpio",
-        "Categoria": "Tecnologia",
-        "Quantidade": 10,
-        "Disponiveis": 10
-    },
-    {
-        "Codigo": 2,
-        "Título": "O Pequeno Príncipe",
-        "Autor": "Antoine de Saint-Exupéry",
-        "Categoria": "Poesia",
-        "Quantidade": 1,
-        "Disponiveis": 1
+        "Categoria": "Didático",
+        "Quantidade": 15,
+        "Disponiveis": 14
     }
 ]

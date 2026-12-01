@@ -48,7 +48,7 @@ def validar_positivo(tipo):
             if quantidade > 0:
                 return quantidade
             else:
-                print('DEVE SER MAIOR QUE ZERO.', end='')
+                print('DEVE SER MAIOR QUE ZERO. ', end='')
         except ValueError:
             print('DIGITE APENAS NÚMEROS. ', end='')
 
