@@ -2,6 +2,7 @@ from cadastros import cadastro_livro, cadastro_usuario, livros, usuarios
 from utilidades import limpar_tela
 from listagens import listagem_cadastros
 from emprestimos import emprestimo_livro
+from devolucao import devolucao_livro
 
 while True:
     limpar_tela()
@@ -38,6 +39,8 @@ while True:
             listagem_cadastros(usuarios, 'USUÁRIOS')
         case 5:
             emprestimo_livro()
+        case 6:
+            devolucao_livro()
         case 9:
             print('PROGRAMA FINALIZADO...')
             break

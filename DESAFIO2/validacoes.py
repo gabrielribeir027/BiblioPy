@@ -75,3 +75,6 @@ def validar_codigo_emprestimos(lista, tipo):
         except ValueError:
             print('DIGITE UM CÓDIGO VÁLIDO. ', end='')
             continue
+
+def validar_codigo_devolucao(lista, tipo):
+    codigo = int(input(f'Informe o código do {tipo}'))
