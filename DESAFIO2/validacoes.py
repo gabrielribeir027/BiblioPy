@@ -78,17 +78,23 @@ def validar_codigo_emprestimos(lista, tipo):
 
 def validar_codigo_devolucao(lista, tipo):
     while True:
-        codigo = int(input(f'Informe o código do {tipo}: '))
+        try:
+            codigo = int(input(f'Informe o código do {tipo}: '))
 
-        if tipo == 'Livro':
-            chave = 'Código do Livro'
-        else:
-            chave = 'Código do Usuário'
+            if codigo == 0:
+                return None
 
-        for emprestimo in lista:
-            if emprestimo[chave] == codigo:
-                return codigo  
-        else:
-            print('CÓDIGO NÃO ENCONTRADO! ',end='')
+            if tipo == 'Livro':
+                chave = 'Código do Livro'
+            else:
+                chave = 'Código do Usuário'
+
+            for emprestimo in lista:
+                if emprestimo[chave] == codigo:
+                    return codigo  
+            else:
+                print('CÓDIGO NÃO ENCONTRADO! ',end='')
+        except ValueError:
+            print('APENAS NÚMEROS! ',end='')
 
              

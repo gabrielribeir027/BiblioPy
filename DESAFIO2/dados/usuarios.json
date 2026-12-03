@@ -4,13 +4,13 @@
         "Nome": "Gabriel Santos Ribeiro",
         "Tipo de usuário": "Estudante",
         "Curso ou setor": "Ciência Da Computação",
-        "Emprestimos": 0
+        "Emprestimos": 1
     },
     {
         "Codigo": 2,
         "Nome": "Giovanna Proença Paz Freire",
         "Tipo de usuário": "Estudante",
         "Curso ou setor": "Odontologia",
-        "Emprestimos": 2
+        "Emprestimos": 0
     }
 ]

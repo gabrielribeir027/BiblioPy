@@ -5,6 +5,14 @@
         "Autor": "André Olimpio",
         "Categoria": "Didático",
         "Quantidade": 15,
-        "Disponiveis": 14
+        "Disponiveis": 15
+    },
+    {
+        "Codigo": 2,
+        "Título": "Diário De Um Banana",
+        "Autor": "Peter Parker",
+        "Categoria": "Infantil",
+        "Quantidade": 25,
+        "Disponiveis": 25
     }
 ]
