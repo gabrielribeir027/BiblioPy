@@ -5,7 +5,7 @@
         "Autor": "André Olimpio",
         "Categoria": "Didático",
         "Quantidade": 15,
-        "Disponiveis": 15
+        "Disponiveis": 13
     },
     {
         "Codigo": 2,
@@ -13,6 +13,14 @@
         "Autor": "Peter Parker",
         "Categoria": "Infantil",
         "Quantidade": 25,
-        "Disponiveis": 25
+        "Disponiveis": 24
+    },
+    {
+        "Codigo": 3,
+        "Título": "Pai Rico, Pai Pobre",
+        "Autor": "Robert Kiyosaki, Sharon L. Lechter",
+        "Categoria": "Finanças",
+        "Quantidade": 1,
+        "Disponiveis": 0
     }
 ]

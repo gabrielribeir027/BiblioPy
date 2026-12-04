@@ -22,6 +22,7 @@ categorias_livros = (
     "Poesia",
     "Quadrinhos",
     "Didático",
+    "Finanças"
 )
 def cadastro_livro():
     
@@ -53,6 +54,7 @@ def cadastro_livro():
         livros.append(dados_livros)
         salvar_dados('livros.json', livros)
 
+        print('='*40)
         print('→ LIVRO CADASTRADO COM SUCESSO.') 
         input('Pressione ENTER para continuar...')
 
@@ -89,5 +91,7 @@ def cadastro_usuario():
         usuarios.append(dados_usuarios)
         salvar_dados('usuarios.json', usuarios)
 
+
+        print('='*40)
         print('→ USUÁRIO CADASTRADO COM SUCESSO. ') 
         input('Pressione ENTER para continuar...')

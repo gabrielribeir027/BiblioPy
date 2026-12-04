@@ -1,1 +1,30 @@
-[]
+[
+    {
+        "Código do Usuário": 2,
+        "Nome": "Giovanna Proença Paz Freire",
+        "Código do Livro": 2,
+        "Título do Livro:": "Diário De Um Banana",
+        "Dias de empréstimo": 2
+    },
+    {
+        "Código do Usuário": 1,
+        "Nome": "Gabriel Santos Ribeiro",
+        "Código do Livro": 3,
+        "Título do Livro:": "Pai Rico, Pai Pobre",
+        "Dias de empréstimo": 2
+    },
+    {
+        "Código do Usuário": 2,
+        "Nome": "Giovanna Proença Paz Freire",
+        "Código do Livro": 1,
+        "Título do Livro:": "Python Básico",
+        "Dias de empréstimo": 2
+    },
+    {
+        "Código do Usuário": 3,
+        "Nome": "Walderi César Ribeiro",
+        "Código do Livro": 1,
+        "Título do Livro:": "Python Básico",
+        "Dias de empréstimo": 6
+    }
+]

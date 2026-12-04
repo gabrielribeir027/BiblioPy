@@ -4,9 +4,7 @@ def listagem_cadastros(lista, tipo):
     limpar_tela()
     print('{:=^40}'.format(f' LISTA DE {tipo} '))
 
-    tamanho_listas = len(lista)
-
-    if tamanho_listas == 0:
+    if len(lista) == 0:
         print(f'{tipo} AINDA NÃO CADASTRADOS! ')
         
     else:

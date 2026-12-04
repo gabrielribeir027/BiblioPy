@@ -3,6 +3,7 @@ from utilidades import limpar_tela
 from listagens import listagem_cadastros
 from emprestimos import emprestimo_livro
 from devolucao import devolucao_livro
+from consultas import consultar_livro
 
 while True:
     limpar_tela()
@@ -16,6 +17,7 @@ while True:
     7 - Consultar situação de um livro
     8 - Consultar resumo da biblioteca
     9 - Encerrar aplicação''')
+    print('='*40)
 
     try:
         opcao = int(input('Informe a opção desejada: '))
@@ -41,6 +43,8 @@ while True:
             emprestimo_livro()
         case 6:
             devolucao_livro()
+        case 7:
+            consultar_livro()
         case 9:
             print('PROGRAMA FINALIZADO...')
             break

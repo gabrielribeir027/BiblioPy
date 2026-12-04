@@ -24,16 +24,19 @@ def devolucao_livro():
             print('\033[7m\033[1;30;33m DIGITE 0 PARA CANCELAR. \033[m')
 
             id_livro = validar_codigo_devolucao(emprestimos, 'Livro')
-            if id_livro is None: 
+            if id_livro is None:
+                print('='*40) 
                 print('→ DEVOLUÇÃO CANCELADA COM SUCESSO. ') 
                 input('Pressione ENTER para continuar...')
                 continue
 
             id_usuario = validar_codigo_devolucao(emprestimos, 'Usuário')
             if id_usuario is None:
+                print('='*40)
                 print('→ DEVOLUÇÃO CANCELADA COM SUCESSO. ') 
                 input('Pressione ENTER para continuar...')
                 continue
+
             devolucao_realizada = False
             for indice, emprestimo in enumerate(emprestimos):
                 if emprestimo['Código do Livro'] == id_livro and emprestimo['Código do Usuário'] == id_usuario:
@@ -50,6 +53,7 @@ def devolucao_livro():
                         salvar_dados('livros.json', livros)
                         salvar_dados('emprestimos.json', emprestimos)
 
+                        print('='*40)
                         print('→ DEVOLUÇÃO REALIZADA COM SUCESSO. ') 
                         input('Pressione ENTER para continuar...')
 
@@ -57,9 +61,9 @@ def devolucao_livro():
 
                         break
                     
-                    if not devolucao_realizada:
-                        print('INFORMAÇÕES INVÁLIDAS!')
-                        input('Pressione ENTER para continuar...')
-                        continue
-                
-    
+            if not devolucao_realizada:
+                print('='*40)
+                print('INFORMAÇÕES INVÁLIDAS!')
+                input('Pressione ENTER para continuar...')
+                continue
+                  

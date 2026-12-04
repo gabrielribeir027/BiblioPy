@@ -69,6 +69,7 @@ def emprestimo_livro():
                     salvar_dados('emprestimos.json',emprestimos)
                     salvar_dados('usuarios.json', usuarios)
 
+                    print('='*40)
                     print('→ EMPRÉSTIMO REALIZADO COM SUCESSO. ') 
                     input('Pressione ENTER para continuar...')
                 else:
