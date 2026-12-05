@@ -4,6 +4,7 @@ from listagens import listagem_cadastros
 from emprestimos import emprestimo_livro
 from devolucao import devolucao_livro
 from consultas import consultar_livro
+from resumo import resumo_biblioteca
 
 while True:
     limpar_tela()
@@ -45,6 +46,8 @@ while True:
             devolucao_livro()
         case 7:
             consultar_livro()
+        case 8:
+            resumo_biblioteca()
         case 9:
             print('PROGRAMA FINALIZADO...')
             break
