@@ -5,6 +5,7 @@ from emprestimos import emprestimo_livro
 from devolucao import devolucao_livro
 from consultas import consultar_livro
 from resumo import resumo_biblioteca
+from alteracoes import alterar_dados
 
 while True:
     limpar_tela()
@@ -17,12 +18,22 @@ while True:
     6 - Realizar devolução
     7 - Consultar situação de um livro
     8 - Consultar resumo da biblioteca
-    9 - Encerrar aplicação''')
+    9 - Alterar cadastro de livro
+    10 - Alterar cadastro de usuário
+    11 - Excluir livro
+    12 - Excluir usuário
+    13 - Visualizar matriz de movimentação
+    14 - Consultar análise estatística
+    15 - Consultar ranking de livros
+    16 - Realizar busca recursiva
+    17 - Consultar soma recursiva de empréstimos
+    18 - Gerar relatório consolidado
+    0 - Encerrar aplicação''')
     print('='*40)
 
     try:
         opcao = int(input('Informe a opção desejada: '))
-        if opcao < 1 or opcao > 9:
+        if opcao < 0 or opcao > 18:
             print('OPÇÃO INVÁLIDA. ')
             input('Pressione ENTER para continuar...')
             continue
@@ -48,7 +59,12 @@ while True:
             consultar_livro()
         case 8:
             resumo_biblioteca()
-        case 9:
+        case 9: 
+            alterar_dados(livros, 'LIVROS')
+        case 10:
+            alterar_dados(usuarios, 'USUÁRIOS')
+            
+        case 0:
             print('PROGRAMA FINALIZADO...')
             break
     
