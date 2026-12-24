@@ -21,7 +21,7 @@ def consultar_livro():
                 break
 
             try:
-                codigo_busca = int(input('Informe o código do livro: '))
+                #codigo_busca = int(input('Informe o código do livro: '))
 
                 for livro in livros:
                     if livro['Codigo'] == codigo_busca:

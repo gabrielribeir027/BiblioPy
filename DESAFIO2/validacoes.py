@@ -97,4 +97,18 @@ def validar_codigo_devolucao(lista, tipo):
         except ValueError:
             print('APENAS NÚMEROS! ',end='')
 
-             
+def validar_codigo_consulta(listas, tipo):
+    while True:
+        try:
+            codigo_busca = int(input(f'Informe o código do {tipo}: '))
+            for lista in listas:
+                if lista['Codigo'] == codigo_busca:
+                    # Código encontrado!
+                    return codigo_busca
+            
+            else:
+                print('CÓDIGO NÃO ENCONTRADO! ')
+                input('Pressione ENTER para continuar...')
+        except ValueError:
+            print('APENAS NÚMEROS! ')
+            input('Pressione ENTER para continuar...')            
