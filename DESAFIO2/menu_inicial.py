@@ -63,7 +63,6 @@ while True:
             alterar_dados(livros, 'LIVROS')
         case 10:
             alterar_dados(usuarios, 'USUÁRIOS')
-            
         case 0:
             print('PROGRAMA FINALIZADO...')
             break

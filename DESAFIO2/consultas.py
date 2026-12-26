@@ -1,6 +1,7 @@
 from utilidades import limpar_tela
 from cadastros import livros
 from emprestimos import emprestimos
+from validacoes import validar_codigo_consulta
 
 def consultar_livro():
 
@@ -20,36 +21,30 @@ def consultar_livro():
             if opcao == 'N':
                 break
 
-            try:
-                #codigo_busca = int(input('Informe o código do livro: '))
+            # Validação do código do livro!
+            codigo = validar_codigo_consulta(livros, 'livro')
 
-                for livro in livros:
-                    if livro['Codigo'] == codigo_busca:
+            for livro in livros:
+                if livro['Codigo'] == codigo:
 
-                        print('{:=^40}'.format(' INFORMAÇÕES DO LIVRO '))
+                    print('{:=^40}'.format(' INFORMAÇÕES DO LIVRO '))
 
-                        for chave, valor in livro.items(): # Livro!
-                            print(f'\033[1;33m{chave}\033[m: {valor}')
+                    # Print de INFO!
+                    for chave, valor in livro.items():
+                        print(f'\033[1;33m{chave}\033[m: {valor}')
 
-                        print('{:=^40}'.format(' EXEMPLARES EMPRESTADOS '))
-                        for emprestimo in emprestimos:
-                            if emprestimo['Código do Livro'] == codigo_busca:
-                                emprestimo_encontrado = True
+                    # Print de INFO empréstimo!
+                    print('{:=^40}'.format(' EXEMPLARES EMPRESTADOS '))
+                    for emprestimo in emprestimos:
+                        if emprestimo['Código do Livro'] == codigo:
+                            emprestimo_encontrado = True
 
-                                for chave, valor in emprestimo.items(): # Empréstimo!
-                                    print(f'\033[1;33m{chave}\033[m: {valor}')
-                                print('=' * 40)
+                            for chave, valor in emprestimo.items(): # Empréstimo!
+                                print(f'\033[1;33m{chave}\033[m: {valor}')
+                            print('=' * 40)
 
-                        if not emprestimo_encontrado:
-                            print('NENHUM EXEMPLAR EMPRESTADO NO MOMENTO!')
+                    if not emprestimo_encontrado:
+                        print('NENHUM EXEMPLAR EMPRESTADO NO MOMENTO!')
 
-                        input('Pressione ENTER para continuar...')
-                        break
-                else:
-                    print('CÓDIGO NÃO ENCONTRADO! ')
                     input('Pressione ENTER para continuar...')
-
-            except ValueError:
-                print('APENAS NÚMEROS! ')
-                input('Pressione ENTER para continuar...')
-                    
+                    break

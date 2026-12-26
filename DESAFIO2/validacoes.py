@@ -99,13 +99,19 @@ def validar_codigo_devolucao(lista, tipo):
 
 def validar_codigo_consulta(listas, tipo):
     while True:
+
         try:
             codigo_busca = int(input(f'Informe o código do {tipo}: '))
             for lista in listas:
                 if lista['Codigo'] == codigo_busca:
+
                     # Código encontrado!
                     return codigo_busca
-            
+                
+            if codigo_busca <= 0:
+                print('O CÓDIGO DEVE SER MAIOR QUE ZERO!')
+                continue
+
             else:
                 print('CÓDIGO NÃO ENCONTRADO! ')
                 input('Pressione ENTER para continuar...')
