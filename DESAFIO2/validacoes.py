@@ -101,7 +101,7 @@ def validar_codigo_consulta(listas, tipo):
     while True:
 
         try:
-            codigo_busca = int(input(f'Informe o código do {tipo}: '))
+            codigo_busca = int(input(f'Informe o código do cadastro: '))
             for lista in listas:
                 if lista['Codigo'] == codigo_busca:
 

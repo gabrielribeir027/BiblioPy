@@ -13,7 +13,7 @@ def alterar_dados(dados, tipo):
             input('Pressione ENTER para continuar...')
             break
         else:
-            opcao = str(input(f'Deseja alterar algum cadastro? [S/N] ')).upper()
+            opcao = str(input(f'Deseja alterar algum cadastro? [S/N] ')).upper() 
             while opcao not in ('S','N'):
                     opcao = str(input('ERRO! Deseja emprestar? [S/N] ')).upper()    
             if opcao == 'N':
