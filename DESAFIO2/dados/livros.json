@@ -1,16 +1,16 @@
 [
     {
         "Codigo": 1,
-        "Título": "Python Básico",
+        "Título": "Python Avançado",
         "Autor": "André Olimpio",
-        "Categoria": "Didático",
-        "Quantidade": 15,
-        "Disponiveis": 13
+        "Categoria": "Autoajuda",
+        "Quantidade": 8,
+        "Disponiveis": 6
     },
     {
         "Codigo": 2,
-        "Título": "Diário De Um Banana",
-        "Autor": "Peter Parker",
+        "Título": "Hello World!",
+        "Autor": "Tom Holland",
         "Categoria": "Infantil",
         "Quantidade": 25,
         "Disponiveis": 24

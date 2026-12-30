@@ -50,7 +50,7 @@ def validar_positivo(tipo):
             else:
                 print('DEVE SER MAIOR QUE ZERO. ', end='')
         except ValueError:
-            print('DIGITE APENAS NÚMEROS. ', end='')
+            print('DIGITE UM NÚMERO INTEIRO VÁLIDO. ', end='')
 
 def validar_codigo_emprestimos(lista, tipo):
     while True:

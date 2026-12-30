@@ -56,7 +56,7 @@ def emprestimo_livro():
                                 'Código do Usuário': usuario_emprestimo,
                                 'Nome': nome_usuario,
                                 'Código do Livro': livro_emprestimo,
-                                'Título do Livro:': titulo_livro, 
+                                'Título do Livro': titulo_livro, 
                                 'Dias de empréstimo': quantidade_emprestimo
                             }
                     

@@ -1,8 +1,8 @@
-from textwrap import dedent
 from utilidades import limpar_tela
-from cadastros import livros, usuarios
-from validacoes import validar_codigo_consulta
-from persistencia import salvar_dados       
+from cadastros import livros, usuarios, categorias_livros
+from validacoes import validar_codigo_consulta, validar_entrada, validar_tipos, validar_positivo
+from persistencia import salvar_dados 
+from emprestimos import emprestimos      
 
 def alterar_dados(dados, tipo):
     while True:
@@ -16,32 +16,93 @@ def alterar_dados(dados, tipo):
         else:
             opcao = str(input(f'Deseja alterar algum cadastro? [S/N] ')).upper() 
             while opcao not in ('S','N'):
-                    opcao = str(input('ERRO! Deseja emprestar? [S/N] ')).upper()    
+                    opcao = str(input('ERRO! Deseja alterar? [S/N] ')).upper()    
             if opcao == 'N':
                 break
-                
+  
             codigo = validar_codigo_consulta(dados, tipo)
+            limpar_tela()
 
-            print('{:=^40}'.format(' INFORMAÇÕES ATUAIS '))
-            for dado in dados:
-                if dado['Codigo'] == codigo:
-                    for chave, valor in dado.items():
-                        print(f'\033[1;33m{chave}\033[m: {valor}')  
 
-            if tipo == 'LIVROS':
-                while True:
+            # Menu de livros, opções de alteração!
+            while True:
+                limpar_tela()
+        
+                for dado in dados:
+                    if dado['Codigo'] == codigo:
+                        break
+
+                print('{:=^40}'.format(' INFORMAÇÕES ATUAIS '))
+                for chave, valor in dado.items():
+                    print(f'\033[1;33m{chave}\033[m: {valor}')  
+
+                if tipo == 'LIVROS':
                     print('{:=^40}'.format(' ALTERAÇÃO DE LIVRO '))
                     print('''    1 - Título
     2 - Autor
     3 - Categoria
     4 - Quantidade
     0 - Voltar ''')
-                    opcao = int(input('Informe a opção desejada: '))
+                    
+                    # Tratamento de erros do menu!
+                    try:
+                        opcao = int(input('Informe a opção desejada: '))
+
+                        if opcao < 0 or opcao > 4:
+                            print('OPÇÃO INVÁLIDA. ')
+                            input('Pressione ENTER para continuar...')
+                            continue
+                    except ValueError:
+                        print('APENAS NÚMEROS. ')
+                        input('Pressione ENTER para continuar...')
+                        continue
 
                     match opcao:
                         case 0:
                             break
                         case 1:
+                            titulo = validar_entrada('TÍTULO DA OBRA')
 
-                            input('Pressione ENTER para continuar...')
-     
+                            dado['Título'] = titulo
+
+                            # Atualização de dados empréstimos!
+                            for emprestimo in emprestimos:
+                                if emprestimo['Código do Livro'] == codigo:
+                                    emprestimo['Título do Livro'] = titulo
+
+                            salvar_dados('livros.json', livros)
+                            salvar_dados('emprestimos.json', emprestimos)
+                            print('TÍTULO ALTERADO COM SUCESSO!')
+                            
+                        case 2:
+                            autor = validar_entrada('AUTOR')
+                            dado['Autor'] = autor
+                            salvar_dados('livros.json', livros)
+                            print('AUTOR ALTERADO COM SUCESSO!')
+
+                        case 3:
+                            categoria = validar_tipos('CATEGORIA', categorias_livros)
+                            dado['Categoria'] = categoria
+                            salvar_dados('livros.json', livros)
+                            print('CATEGORIA ALTERADA COM SUCESSO!')
+
+                        case 4:
+                            quantidade = validar_positivo('QUANTIDADE DE EXEMPLARES')
+
+                            emprestados = dado['Quantidade'] - dado['Disponiveis']
+                            if quantidade < emprestados:
+                                print('QUANTIDADE INVÁLIDA.')
+                                input('Pressione ENTER para continuar...')
+                                continue
+                            else:
+                                dado['Quantidade'] = quantidade
+                                dado['Disponiveis'] = quantidade - emprestados
+
+                                salvar_dados('livros.json', livros)
+                                print('QUANTIDADE ALTERADA COM SUCESSO!')
+
+                    input('Pressione ENTER para continuar...')
+
+                # Menu de usuários, opções de alteração!
+                if tipo == 'USUÁRIOS':
+                    print('HELLO WORLD ')
