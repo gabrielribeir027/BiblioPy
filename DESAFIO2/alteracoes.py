@@ -6,7 +6,7 @@ from emprestimos import emprestimos
 
 def alterar_dados(dados, tipo):
     while True:
-        limpar_tela()
+        # limpar_tela()
         print('{:=^40}'.format(' ALTERAÇÃO DE DADOS '))
         
         if len(dados) == 0:
@@ -14,10 +14,10 @@ def alterar_dados(dados, tipo):
             input('Pressione ENTER para continuar...')
             break
         else:
-            opcao = str(input(f'Deseja alterar algum cadastro? [S/N] ')).upper() 
-            while opcao not in ('S','N'):
-                    opcao = str(input('ERRO! Deseja alterar? [S/N] ')).upper()    
-            if opcao == 'N':
+            opcao_livro = str(input(f'Deseja alterar algum cadastro? [S/N] ')).upper() 
+            while opcao_livro not in ('S','N'):
+                    opcao_livro = str(input('ERRO! Deseja alterar? [S/N] ')).upper()    
+            if opcao_livro == 'N':
                 break
   
             codigo = validar_codigo_consulta(dados, tipo)
@@ -46,9 +46,9 @@ def alterar_dados(dados, tipo):
                     
                     # Tratamento de erros do menu!
                     try:
-                        opcao = int(input('Informe a opção desejada: '))
+                        opcao_livro = int(input('Informe a opção desejada: '))
 
-                        if opcao < 0 or opcao > 4:
+                        if opcao_livro < 0 or opcao_livro > 4:
                             print('OPÇÃO INVÁLIDA. ')
                             input('Pressione ENTER para continuar...')
                             continue
@@ -57,7 +57,7 @@ def alterar_dados(dados, tipo):
                         input('Pressione ENTER para continuar...')
                         continue
 
-                    match opcao:
+                    match opcao_livro:
                         case 0:
                             break
                         case 1:
@@ -104,5 +104,30 @@ def alterar_dados(dados, tipo):
                     input('Pressione ENTER para continuar...')
 
                 # Menu de usuários, opções de alteração!
-                if tipo == 'USUÁRIOS':
-                    print('HELLO WORLD ')
+                else:
+                    print('{:=^40}'.format(' ALTERAÇÃO DE USUÁRIO '))
+                    print('''    1 - Nome
+    2 - Tipo de usuário
+    3 - Curso ou setor
+    0 - Voltar ''')
+                    # Tratamento de erros do menu!
+                    try:
+                        opcao_usuario = int(input('Informe a opção desejada: '))
+
+                        if opcao_usuario < 0 or opcao_usuario > 4:
+                            print('OPÇÃO INVÁLIDA. ')
+                            input('Pressione ENTER para continuar...')
+                            continue
+                    except ValueError:
+                        print('APENAS NÚMEROS. ')
+                        input('Pressione ENTER para continuar...')
+                        continue 
+
+                    match opcao_usuario:
+                        case 0:
+                            break
+                        case 1:
+                            nome = validar_entrada('NOME COMPLETO DO USUÁRIO')
+
+                            dado['Nome'] = nome
+                            
