@@ -1,14 +1,14 @@
 [
     {
         "Codigo": 1,
-        "Nome": "Gabriel Santos Ribeiro",
+        "Nome": "Gabriel Ribeiro Paz",
         "Tipo de usuário": "Estudante",
         "Curso ou setor": "Ciência Da Computação",
         "Emprestimos": 4
     },
     {
         "Codigo": 2,
-        "Nome": "Giovanna Proença Paz Freire",
+        "Nome": "Giovanna Paz",
         "Tipo de usuário": "Estudante",
         "Curso ou setor": "Odontologia",
         "Emprestimos": 3

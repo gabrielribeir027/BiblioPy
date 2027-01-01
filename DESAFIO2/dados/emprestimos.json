@@ -1,21 +1,21 @@
 [
     {
         "Código do Usuário": 2,
-        "Nome": "Giovanna Proença Paz Freire",
+        "Nome": "Giovanna Paz",
         "Código do Livro": 2,
         "Título do Livro": "Hello World!",
         "Dias de empréstimo": 2
     },
     {
         "Código do Usuário": 1,
-        "Nome": "Gabriel Santos Ribeiro",
+        "Nome": "Gabriel Ribeiro Paz",
         "Código do Livro": 3,
         "Título do Livro": "Pai Rico, Pai Pobre",
         "Dias de empréstimo": 2
     },
     {
         "Código do Usuário": 2,
-        "Nome": "Giovanna Proença Paz Freire",
+        "Nome": "Giovanna Paz",
         "Código do Livro": 1,
         "Título do Livro": "Python Avançado",
         "Dias de empréstimo": 2

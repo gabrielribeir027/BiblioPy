@@ -4,7 +4,7 @@ from validacoes import validar_codigo_consulta
 from persistencia import salvar_dados
 from utilidades import limpar_tela
 
-def excluir_livro():
+def excluir_livros():
 
     while True:
         limpar_tela()

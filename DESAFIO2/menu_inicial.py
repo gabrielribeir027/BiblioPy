@@ -5,7 +5,8 @@ from emprestimos import emprestimo_livro
 from devolucao import devolucao_livro
 from consultas import consultar_livro
 from resumo import resumo_biblioteca
-from alteracoes import alterar_dados
+from alteracoes import alterar_livros, alterar_usuarios
+from exclusoes import excluir_livros
 
 while True:
     limpar_tela()
@@ -60,9 +61,11 @@ while True:
         case 8:
             resumo_biblioteca()
         case 9: 
-            alterar_dados(livros, 'LIVROS')
+            alterar_livros(livros, 'LIVROS')
         case 10:
-            alterar_dados(usuarios, 'USUÁRIOS')
+            alterar_usuarios(usuarios, 'USUÁRIOS')
+        case 11:
+            excluir_livros()
         case 0:
             print('PROGRAMA FINALIZADO...')
             break
