@@ -65,7 +65,7 @@ while True:
         case 10:
             alterar_usuarios(usuarios, 'USUÁRIOS')
         case 11:
-            excluir_livros()
+            excluir_livros(livros, 'LIVROS')
         case 0:
             print('PROGRAMA FINALIZADO...')
             break

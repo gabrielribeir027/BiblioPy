@@ -114,7 +114,7 @@ def alterar_usuarios(dados, tipo):
         else:
             opcao_livro = str(input(f'Deseja alterar algum cadastro? [S/N] ')).upper() 
             while opcao_livro not in ('S','N'):
-                    opcao_livro = str(input('ERRO! Deseja alterar? [S/N] ')).upper()    
+                opcao_livro = str(input('ERRO! Deseja alterar? [S/N] ')).upper()    
             if opcao_livro == 'N':
                 break
     
